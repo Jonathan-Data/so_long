@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="BackendCodeEditorMiscSettings">
+    <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="4d2c6dff-8485-4aa3-ac43-9276b8251e75" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../../ft_printf/ft_hexadecimal.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ft_printf/ft_pointer.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ft_printf/ft_printf.c" beforeDir="false" afterPath="$PROJECT_DIR$/../../ft_printf/ft_printf.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ft_printf/ft_printf.h" beforeDir="false" afterPath="$PROJECT_DIR$/../../ft_printf/ft_printf.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ft_printf/ft_unsigned.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../libft/libft.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../push_swap/Makefile" beforeDir="false" afterPath="$PROJECT_DIR$/../../push_swap/Makefile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../push_swap/includes/push_swap.h" beforeDir="false" afterPath="$PROJECT_DIR$/../../push_swap/includes/push_swap.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../push_swap/push_swap.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../push_swap/src/input/assign_indexes.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../push_swap/src/input/build_stack.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../push_swap/src/input/parse_args.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../push_swap/src/input/split_args.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../push_swap/src/input/utils.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../push_swap/src/operations/push.c" beforeDir="false" afterPath="$PROJECT_DIR$/../../push_swap/src/operations/push.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../push_swap/src/operations/reverse_rotate.c" beforeDir="false" afterPath="$PROJECT_DIR$/../../push_swap/src/operations/reverse_rotate.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../push_swap/src/operations/rotate.c" beforeDir="false" afterPath="$PROJECT_DIR$/../../push_swap/src/operations/rotate.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../push_swap/src/operations/swap.c" beforeDir="false" afterPath="$PROJECT_DIR$/../../push_swap/src/operations/swap.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../push_swap/src/sorting/cost.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../push_swap/src/sorting/moves.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../push_swap/src/sorting/positions.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../push_swap/src/sorting/sort.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../push_swap/src/utils/abs_val.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../push_swap/src/utils/free_utils.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../push_swap/src/utils/libft/ft_atoi.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../push_swap/src/utils/libft/ft_putchar_fd.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../push_swap/src/utils/libft/ft_putstr_fd.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../push_swap/src/utils/libft/ft_split.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../push_swap/src/utils/libft/ft_strdup.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../push_swap/src/utils/libft/ft_strjoin.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../push_swap/src/utils/libft/ft_strlen.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../push_swap/src/utils/libft/libft.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../push_swap/src/utils/utils1." beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../push_swap/src/utils/utils1.c" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="ProjectApplicationVersion">
+    <option name="ide" value="CLion" />
+    <option name="majorVersion" value="2025" />
+    <option name="minorVersion" value="1" />
+    <option name="productBranch" value="Classic" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 0
+}]]></component>
+  <component name="ProjectId" id="31NOsoOAZQhgHxfprEF9QWu41i5" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.RadMigrateCodeStyle": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "git-widget-placeholder": "main",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="4d2c6dff-8485-4aa3-ac43-9276b8251e75" name="Changes" comment="" />
+      <created>1755361274870</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1755361274870</updated>
+      <workItem from="1755361277361" duration="6000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
